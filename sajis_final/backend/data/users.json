@@ -1,0 +1,40 @@
+[
+  {
+    "id": "user-admin-1",
+    "name": "Admin User",
+    "email": "admin@sajis.com",
+    "password": "$2a$10$rZ8qYGKx5KjKvYZ8Z8Z8ZOZ8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8",
+    "role": "admin",
+    "phone": "+1234567890",
+    "address": "123 Admin Street, City",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "isActive": true
+  },
+  {
+    "id": "user-seller-1",
+    "name": "Natural Foods Supplier",
+    "email": "seller@sajis.com",
+    "password": "$2a$10$rZ8qYGKx5KjKvYZ8Z8Z8ZOZ8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8",
+    "role": "seller",
+    "phone": "+1234567891",
+    "address": "456 Seller Avenue, City",
+    "businessName": "Natural Foods Co.",
+    "businessLicense": "NFL-2026-001",
+    "rating": 4.8,
+    "totalSales": 0,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "isActive": true,
+    "approved": true
+  },
+  {
+    "id": "user-customer-1",
+    "name": "John Customer",
+    "email": "customer@sajis.com",
+    "password": "$2a$10$rZ8qYGKx5KjKvYZ8Z8Z8ZOZ8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8Z8",
+    "role": "customer",
+    "phone": "+1234567892",
+    "address": "789 Customer Road, City",
+    "createdAt": "2026-02-01T00:00:00.000Z",
+    "isActive": true
+  }
+]
